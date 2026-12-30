@@ -1,0 +1,43 @@
+Last Mile · Windows Preview 1
+Last Mile © 2026 Jacob Stucky. Original contributions only.
+
+The voices, music and sound effects were generated with OpenAI Sound.
+The startup art and some shop interiors use AI-generated imagery.
+
+Technology
+
+Last Mile uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+City and characters
+
+Downtown West Modular Pack — PurePolygons
+Procedural Building Generator — Procedural World Lab
+City Sample Crowds and City Sample Vehicles — Epic Games
+MetaHuman, MetaHuman Crowd Sample and MetaHuman Creator Core Data — Epic Games
+Game Animation Sample and Unreal Engine Mannequins — Epic Games
+Sports & Athletics Motion Pack — Motifect
+
+Wardrobe
+
+Tank Top for MetaHumans – Parametric Outfit — QuingKhaos
+Swimsuit 5 — Aokili
+ADS TShirt for Metahuman (Henley TShirt) — ADS
+Half T-Shirt Outfit for MetaHuman — polycornStudio
+
+Third-party software and fonts
+
+Microsoft DirectX 12 Agility SDK, DirectML, XAudio2, ONNX Runtime,
+MsQuic and Visual C++ Redistributable — Microsoft
+NVIDIA Nsight Aftermath and NVAPI — NVIDIA Corporation
+https://archive.docs.nvidia.com/nsight-aftermath/2025.5/CopyrightAndLicenses/
+
+This software is based in part on the work of the Independent JPEG Group.
+Last Mile is based in part on the work of the libwebsockets project (https://libwebsockets.org).
+Portions of this software are copyright © The FreeType Project (http://www.freetype.org). All rights reserved.
+This product includes software developed by the OpenSSL Project for use in the OpenSSL Toolkit (http://www.openssl.org/)
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com)
+This product includes software written by Tim Hudson (tjh@cryptsoft.com)
+
+See NOTICES.txt and the Notices folder for copyright notices and licenses.
+All referenced assets remain the property of their respective rights holders.

@@ -1,0 +1,33 @@
+Last Mile · Windows Preview 1
+End user license agreement
+
+Please read these terms before playing. By running Last Mile,
+you agree to these terms. If you do not agree, do not run the game.
+
+You may install and play Last Mile free of charge. You may share the
+link to the official download page. This permission does not include
+redistributing the game files, reselling the game or extracting assets
+for use in other projects.
+You may use the bundled Unreal Engine technology and licensed game content
+only as incorporated in the compiled game, as an inseparable part of it,
+and only as needed to play the game. No separate rights to the engine or
+the underlying assets are granted.
+
+Use the proprietary Microsoft and NVIDIA components supplied with the
+game only as needed to install and play it on Windows. Do not otherwise
+copy, sell, rent, sublicense, transfer, distribute, modify or create
+derivative works of them. Do not reverse engineer, decompile or disassemble
+them, bypass technical restrictions or remove proprietary notices.
+These restrictions do not apply where applicable law or a separate
+component license permits the activity. The vendors retain their
+intellectual property rights. Applicable export laws continue to apply.
+
+To the extent allowed by applicable law, the game provider, Epic Games,
+Inc., and their licensors and suppliers disclaim all representations,
+warranties, conditions and liabilities relating to the licensed technology
+and licensed content, including Unreal Engine and third-party game assets.
+These components are provided as is. This agreement does not limit any
+rights that applicable law does not allow you to waive.
+
+Separate third-party software licenses continue to apply to their
+respective components. See NOTICES.txt and the Notices folder.
