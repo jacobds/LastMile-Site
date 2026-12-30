@@ -67,7 +67,6 @@ If Windows reports a missing Visual C++ runtime, run `Engine\Extras\Redist\en-us
 | Move or ride | `W` `A` `S` `D` |
 | Interact, mount or dismount | `E` |
 | Jump, vault or climb | `Space`. Tap again near a wall to kick off. |
-| Look for parkour grips on foot | `F` |
 | Open Streetwise | `M` |
 | Open the phone | `Tab` |
 | Save and quit | `Alt` + `F4`, then choose **Save and Quit**, pick a slot and confirm. |
